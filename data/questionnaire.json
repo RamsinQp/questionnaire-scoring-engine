@@ -1,0 +1,12 @@
+{
+  "title": "Questionnaire template",
+  "min_answer": 0,
+  "max_answer": 4,
+  "response_options": ["Response 0", "Response 1", "Response 2", "Response 3", "Response 4"],
+  "items": [
+    {"id": "item_1", "text": "Replace this text with your first questionnaire item.", "subscale": "main"}
+  ],
+  "subscales": {
+    "main": ["item_1"]
+  }
+}

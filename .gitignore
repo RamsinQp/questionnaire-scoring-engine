@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+data/score_report.txt
+data/scores.csv
+data/score_distribution.png
+/questionnaire.json
+LINKEDIN_POST_DRAFT.md
